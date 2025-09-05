@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suryodaya College</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4CAF50; /* Green */
+            --secondary-color: #f4f4f4;
+            --text-color: #333;
+            --dark-bg-color: #2c3e50; /* Dark Blue */
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .header-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1621345513907-2852233f21d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1MDkwMDd8MHwxfHNlYXJjaHwyMHx8Y29sbGVnZXxlbnwwfHx8fDE3MjU0OTg2ODJ8MA&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center center/cover;
+            height: 60vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .header-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        .header-content {
+            z-index: 2;
+        }
+
+        .header-content h1 {
+            font-size: 3.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .header-content p {
+            font-size: 1.2em;
+        }
+
+        .navbar {
+            background-color: var(--dark-bg-color);
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            background-color: var(--primary-color);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+        }
+
+        .section h2 {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            color: var(--dark-bg-color);
+            font-size: 2em;
+            margin-top: 0;
+        }
+
+        /* --- Admission Form CSS --- */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box; /* Ensures padding doesn't affect total width */
+            font-size: 1em;
+        }
+
+        .form-group button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            font-size: 1.1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .form-group button:hover {
+            background-color: #43a047; /* A slightly darker green */
+        }
+
+        /* --- Footer CSS --- */
+        footer {
+            text-align: center;
+            padding: 25px 0;
+            background-color: var(--dark-bg-color);
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-section">
+        <div class="header-content">
+            <h1>Suryodaya College</h1>
+            <p>[Your College Tagline or Mission]</p>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <a href="#about">About Us</a>
+        <a href="#programs">Programs</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="about" class="section">
+            <h2>About Us</h2>
+            <p>Write a few paragraphs about your college here. For example: its founding year, mission, facilities, and academic excellence.</p>
+        </section>
+
+        <section id="programs" class="section">
+            <h2>Courses and Programs</h2>
+            <p>Provide a list and brief description of the courses offered at Suryodaya College.</p>
+        </section>
+
+        ---
+
+        <section id="admission" class="section">
+            <h2>Admission Inquiry</h2>
+            <p>If you are interested in applying to our college, please fill out the form below. Our team will contact you shortly.</p>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email ID:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Submit Information</button>
+                </div>
+            </form>
+            <p style="font-size: 0.9em; color: #555;">**Note:** This is a basic demo form. For it to work, you will need to set up a back-end (server-side) to receive the form data.</p>
+        </section>
+
+        ---
+
+        <section id="contact" class="section">
+            <h2>Contact Us</h2>
+            <p><strong>Address:</strong> [Your College Full Address]</p>
+            <p><strong>Email:</strong> <a href="mailto:info@suryodayacollege.edu">info@suryodayacollege.edu</a></p>
+            <p><strong>Phone:</strong> [Your College Phone Number]</p>
+            <p><strong>Website:</strong> <a href="http://www.suryodayacollege.edu" target="_blank">[Your College Website URL]</a></p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Suryodaya College. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
